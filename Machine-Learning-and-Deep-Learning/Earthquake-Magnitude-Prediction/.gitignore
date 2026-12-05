@@ -1,0 +1,3 @@
+# Large generated datasets (recreate with scripts/data_extraction.py)
+data/*
+!data/dataset3_noaa_significant.csv

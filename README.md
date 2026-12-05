@@ -17,6 +17,7 @@ A collection of modern data and AI projects focused on analytics engineering, sc
 ### Machine Learning and Deep Learning
 | Project | Description |
 |---------|-------------|
+| [Earthquake Magnitude Prediction](Machine-Learning-and-Deep-Learning/Earthquake-Magnitude-Prediction) | Predicts earthquake magnitude with a Decision Tree and a PyTorch neural network, using magnitude-weighted learning to improve accuracy on high-impact events. |
 | [Multi-Asset 5D Direction Forecasting](Machine-Learning-and-Deep-Learning) | Forecasting the 5-day price direction across multiple assets. |
 | [Telecom Customer Churn Prediction](Machine-Learning-and-Deep-Learning) | Machine learning model to predict telecom customer churn. |
 
