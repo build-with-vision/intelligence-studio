@@ -1,8 +1,13 @@
 # intelligence-studio
 
-A collection of modern data and AI projects focused on analytics engineering, scalable data workflows, business intelligence, and applied machine learning.
+A collection of modern data and AI projects focused on analytics engineering, scalable data workflows, business intelligence, applied machine learning, and generative AI.
 
 ## Projects
+
+### Generative AI and LLMs
+| Project | Description |
+|---------|-------------|
+| [Retrieval-Augmented Generation (RAG)](Generative-AI-and-LLMs/Retrieval-Augmented-Generation) | End-to-end RAG pipeline using PyPDF, Google Gemini API (OpenAI-compatible endpoint), and ChromaDB to answer questions grounded in an employee handbook with page citations. |
 
 ### Business Intelligence
 | Project | Description |
@@ -23,7 +28,7 @@ A collection of modern data and AI projects focused on analytics engineering, sc
 
 ## Tech stack
 
-Python · SQL · Tableau · Power BI · scikit-learn
+Python · SQL · PyTorch · scikit-learn · ChromaDB · Google Gemini API · Tableau · Power BI
 
 ## License
 

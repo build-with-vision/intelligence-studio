@@ -21,3 +21,15 @@ env/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# ChromaDB local storage
+chroma_db/
+
+# API keys and environment variables
+.env
+
+# Python cache
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
