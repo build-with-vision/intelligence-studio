@@ -1,0 +1,101 @@
+employee_id,name,department_id,hire_date,employment_type,probation_status,distance_from_office_miles
+1,Employee 001,1,2026-06-01,Permanent,Completed,86
+2,Employee 002,2,2026-06-01,Permanent,Completed,19
+3,Employee 003,3,2026-06-01,Permanent,Completed,8
+4,Employee 004,4,2026-06-01,Permanent,Completed,99
+5,Employee 005,5,2026-06-01,Permanent,Completed,40
+6,Employee 006,1,2026-06-01,Permanent,Completed,36
+7,Employee 007,2,2026-06-01,Fixed-term,Completed,33
+8,Employee 008,3,2026-06-01,Permanent,Completed,22
+9,Employee 009,4,2026-06-01,Permanent,Completed,99
+10,Employee 010,5,2027-11-01,Permanent,In probation,18
+11,Employee 011,1,2026-06-01,Permanent,Completed,91
+12,Employee 012,2,2026-06-01,Permanent,Completed,99
+13,Employee 013,3,2026-06-01,Permanent,Completed,74
+14,Employee 014,4,2026-06-01,Fixed-term,Completed,16
+15,Employee 015,5,2026-06-01,Permanent,Completed,80
+16,Employee 016,1,2026-06-01,Permanent,Completed,59
+17,Employee 017,2,2026-06-01,Permanent,Completed,9
+18,Employee 018,3,2026-06-01,Permanent,Completed,8
+19,Employee 019,4,2026-06-01,Permanent,Completed,16
+20,Employee 020,5,2027-11-01,Permanent,In probation,32
+21,Employee 021,1,2026-06-01,Fixed-term,Completed,34
+22,Employee 022,2,2026-06-01,Permanent,Completed,69
+23,Employee 023,3,2026-06-01,Permanent,Completed,82
+24,Employee 024,4,2026-06-01,Permanent,Completed,8
+25,Employee 025,5,2026-06-01,Permanent,Completed,76
+26,Employee 026,1,2026-06-01,Permanent,Completed,30
+27,Employee 027,2,2026-06-01,Permanent,Completed,96
+28,Employee 028,3,2026-06-01,Fixed-term,Completed,88
+29,Employee 029,4,2026-06-01,Permanent,Completed,94
+30,Employee 030,5,2027-11-01,Permanent,In probation,74
+31,Employee 031,1,2026-06-01,Permanent,Completed,58
+32,Employee 032,2,2026-06-01,Permanent,Completed,33
+33,Employee 033,3,2026-06-01,Permanent,Completed,62
+34,Employee 034,4,2026-06-01,Permanent,Completed,80
+35,Employee 035,5,2026-06-01,Fixed-term,Completed,40
+36,Employee 036,1,2026-06-01,Permanent,Completed,5
+37,Employee 037,2,2026-06-01,Permanent,Completed,25
+38,Employee 038,3,2026-06-01,Permanent,Completed,94
+39,Employee 039,4,2026-06-01,Permanent,Completed,59
+40,Employee 040,5,2027-11-01,Permanent,In probation,48
+41,Employee 041,1,2026-06-01,Permanent,Completed,40
+42,Employee 042,2,2026-06-01,Fixed-term,Completed,24
+43,Employee 043,3,2026-06-01,Permanent,Completed,32
+44,Employee 044,4,2026-06-01,Permanent,Completed,48
+45,Employee 045,5,2026-06-01,Permanent,Completed,18
+46,Employee 046,1,2026-06-01,Permanent,Completed,16
+47,Employee 047,2,2026-06-01,Permanent,Completed,53
+48,Employee 048,3,2026-06-01,Permanent,Completed,17
+49,Employee 049,4,2026-06-01,Fixed-term,Completed,50
+50,Employee 050,5,2027-11-01,Permanent,In probation,49
+51,Employee 051,1,2026-06-01,Permanent,Completed,82
+52,Employee 052,2,2026-06-01,Permanent,Completed,38
+53,Employee 053,3,2026-06-01,Permanent,Completed,10
+54,Employee 054,4,2026-06-01,Permanent,Completed,98
+55,Employee 055,5,2026-06-01,Permanent,Completed,63
+56,Employee 056,1,2026-06-01,Fixed-term,Completed,73
+57,Employee 057,2,2026-06-01,Permanent,Completed,20
+58,Employee 058,3,2026-06-01,Permanent,Completed,53
+59,Employee 059,4,2026-06-01,Permanent,Completed,15
+60,Employee 060,5,2027-11-01,Permanent,In probation,75
+61,Employee 061,1,2026-06-01,Permanent,Completed,42
+62,Employee 062,2,2026-06-01,Permanent,Completed,85
+63,Employee 063,3,2026-06-01,Fixed-term,Completed,84
+64,Employee 064,4,2026-06-01,Permanent,Completed,51
+65,Employee 065,5,2026-06-01,Permanent,Completed,78
+66,Employee 066,1,2026-06-01,Permanent,Completed,29
+67,Employee 067,2,2026-06-01,Permanent,Completed,95
+68,Employee 068,3,2026-06-01,Permanent,Completed,13
+69,Employee 069,4,2026-06-01,Permanent,Completed,10
+70,Employee 070,5,2027-11-01,Fixed-term,In probation,89
+71,Employee 071,1,2026-06-01,Permanent,Completed,34
+72,Employee 072,2,2026-06-01,Permanent,Completed,42
+73,Employee 073,3,2026-06-01,Permanent,Completed,15
+74,Employee 074,4,2026-06-01,Permanent,Completed,34
+75,Employee 075,5,2026-06-01,Permanent,Completed,17
+76,Employee 076,1,2026-06-01,Permanent,Completed,53
+77,Employee 077,2,2026-06-01,Fixed-term,Completed,40
+78,Employee 078,3,2026-06-01,Permanent,Completed,63
+79,Employee 079,4,2026-06-01,Permanent,Completed,86
+80,Employee 080,5,2027-11-01,Permanent,In probation,51
+81,Employee 081,1,2026-06-01,Permanent,Completed,25
+82,Employee 082,2,2026-06-01,Permanent,Completed,52
+83,Employee 083,3,2026-06-01,Permanent,Completed,50
+84,Employee 084,4,2026-06-01,Fixed-term,Completed,31
+85,Employee 085,5,2026-06-01,Permanent,Completed,90
+86,Employee 086,1,2026-06-01,Permanent,Completed,39
+87,Employee 087,2,2026-06-01,Permanent,Completed,94
+88,Employee 088,3,2026-06-01,Permanent,Completed,92
+89,Employee 089,4,2026-06-01,Permanent,Completed,87
+90,Employee 090,5,2027-11-01,Permanent,In probation,14
+91,Employee 091,1,2026-06-01,Fixed-term,Completed,82
+92,Employee 092,2,2026-06-01,Permanent,Completed,86
+93,Employee 093,3,2026-06-01,Permanent,Completed,26
+94,Employee 094,4,2026-06-01,Permanent,Completed,73
+95,Employee 095,5,2026-06-01,Permanent,Completed,98
+96,Employee 096,1,2026-06-01,Permanent,Completed,36
+97,Employee 097,2,2026-06-01,Permanent,Completed,25
+98,Employee 098,3,2026-06-01,Fixed-term,Completed,64
+99,Employee 099,4,2026-06-01,Permanent,Completed,53
+100,Employee 100,5,2027-11-01,Permanent,In probation,39

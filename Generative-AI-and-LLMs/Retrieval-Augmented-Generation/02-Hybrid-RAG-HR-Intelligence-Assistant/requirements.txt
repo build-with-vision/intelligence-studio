@@ -1,0 +1,7 @@
+pypdf
+openai
+chromadb
+pandas
+jupyter
+streamlit
+IPython
