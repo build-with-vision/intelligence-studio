@@ -1,72 +1,124 @@
-# Retrieval-Augmented Generation (RAG) Fundamentals
+# Retrieval-Augmented Generation (RAG)
 
-An end-to-end Retrieval-Augmented Generation (RAG) pipeline built in Python. This project ingests a multi-page PDF employee handbook, splits it into sentence-aware overlapping chunks, generates vector embeddings with Google Gemini, stores them in a local ChromaDB vector database, and answers user questions grounded strictly in the retrieved context with page citations.
+A collection of projects exploring Retrieval-Augmented Generation,
+document retrieval, Text-to-SQL, conversational AI and hybrid
+retrieval architectures using Large Language Models.
 
-## Project Structure
+This section progresses from foundational document-based RAG
+to a conversational intelligence system combining unstructured
+documents and structured relational databases.
+
+## Projects
+
+### 01. HR Policy RAG Assistant
+
+An end-to-end document-based RAG pipeline that answers employee
+policy questions using an HR handbook.
+
+**Key Features**
+
+- PDF extraction and document ingestion
+- Sentence-aware overlapping text chunking
+- Google Gemini embeddings
+- Persistent ChromaDB vector storage
+- Cosine similarity search
+- Evidence-grounded answer generation
+- Source page citations
+
+**Technologies:** Python, Gemini, ChromaDB, pypdf
+
+[View Project](./01-HR-Policy-RAG-Assistant/)
+
+---
+
+### 02. Hybrid RAG HR Intelligence Assistant
+
+A conversational AI assistant that combines document-based RAG
+with Text-to-SQL to answer questions across employee handbook
+policies and structured HR database records.
+
+**Key Features**
+
+- Policy-aware document chunking
+- Semantic retrieval using ChromaDB
+- Natural language to SQL generation
+- Conversational memory and query rewriting
+- Intelligent query routing
+- Hybrid document and database retrieval
+- Restricted SQL execution
+- Automated testing and system evaluation
+- Interactive Streamlit application
+
+**Technologies:** Python, Gemini, ChromaDB, SQLite, Pandas,
+Streamlit, unittest
+
+[View Project](./02-Hybrid-RAG-HR-Intelligence-Assistant/)
+
+---
+
+## Project Comparison
+
+| Capability | HR Policy RAG | Hybrid RAG |
+|---|---|---|
+| PDF document retrieval | Yes | Yes |
+| Vector embeddings | Yes | Yes |
+| ChromaDB | Yes | Yes |
+| Page-level citations | Yes | Yes |
+| Policy-aware chunking | No | Yes |
+| Relational database | No | Yes |
+| Text-to-SQL | No | Yes |
+| Conversational memory | No | Yes |
+| Intelligent query routing | No | Yes |
+| Hybrid retrieval | No | Yes |
+| Automated local tests | No | Yes |
+| Streamlit interface | No | Yes |
+
+## Learning Progression
+
+```mermaid
+flowchart TD
+    A[RAG Fundamentals] --> B[Document Ingestion]
+    B --> C[Chunking and Embeddings]
+    C --> D[Vector Storage and Semantic Search]
+    D --> E[Grounded Answer Generation]
+    E --> F[Conversational RAG]
+    F --> G[Text-to-SQL]
+    G --> H[Intelligent Query Routing]
+    H --> I[Hybrid RAG]
+    I --> J[System Evaluation and Application Development]
+```
+
+## Directory Structure
 
 ```text
 Retrieval-Augmented-Generation/
-├── data/
-│   └── northbridge-employee-handbook.pdf   # Source document (9 pages)
-├── documents/
-│   └── rag-fundamentals-guide.pdf          # Technical pipeline reference PDF
-├── notebooks/
-│   └── 01-RAG-Fundamentals.ipynb           # End-to-end RAG implementation
-├── requirements.txt                        # Python dependencies
+├── 01-HR-Policy-RAG-Assistant/
+├── 02-Hybrid-RAG-HR-Intelligence-Assistant/
 └── README.md
 ```
 
-> **Note:** The local `chroma_db/` directory is generated automatically when running the notebook and is excluded from version control via `.gitignore`.
+## Learning Objectives
 
-## Tech Stack
-
-- **PDF Extraction:** `pypdf`
-- **Embeddings:** Google Gemini (`gemini-embedding-2`, 3,072 dimensions) via the OpenAI-compatible SDK
-- **Vector Database:** `chromadb` (persistent local storage, cosine similarity)
-- **LLM Generation:** Google Gemini (`models/gemini-3.5-flash-lite`)
-
-## Pipeline Overview
-
-1. **Document Ingestion:** Extracts text page-by-page from the 9-page PDF handbook (22,614 characters).
-2. **Chunking:** Splits text on sentence boundaries and newlines (`chunk_size=500`, `overlap=50`) into 58 word-safe chunks with page metadata.
-3. **Embeddings:** Batches chunks (`batch_size=32`) and generates 3,072-dimensional vectors using `gemini-embedding-2`.
-4. **Vector Storage:** Upserts all 58 chunks and metadata into a persistent ChromaDB collection (`employee_handbook`).
-5. **Retrieval & Grounded Generation:** Embeds the user's question, retrieves the top 3 closest chunks by cosine distance, and prompts `models/gemini-3.5-flash-lite` to answer strictly from the retrieved context with page citations.
+- Understand the complete RAG architecture.
+- Explore document chunking and embedding strategies.
+- Implement semantic retrieval using vector databases.
+- Generate evidence-grounded responses with citations.
+- Convert natural language questions into SQL queries.
+- Integrate structured and unstructured data sources.
+- Implement conversational memory and intelligent routing.
+- Evaluate retrieval, SQL generation and answer quality.
+- Build interactive Generative AI applications.
 
 ## Getting Started
 
-### 1. Install Dependencies
+Each project is independently organised with its own source data,
+notebooks, documentation and Python dependencies.
 
-```bash
-pip install -r requirements.txt
-```
+Refer to the individual project README files for installation
+instructions, implementation details, evaluation results and
+technical documentation.
 
-Or install directly:
+## Portfolio
 
-```bash
-pip install pypdf openai chromadb
-```
-
-### 2. Get a Gemini API Key
-
-Create a free API key in [Google AI Studio](https://aistudio.google.com/). When you run the notebook, you will be prompted to enter your key securely via `getpass`.
-
-### 3. Run the Notebook
-
-Open `notebooks/01-RAG-Fundamentals.ipynb` in VS Code or Jupyter and run all cells from top to bottom.
-
-## Sample Output
-
-**Question:**
-> *How many days of annual leave are employees entitled to per year?*
-
-**Generated Answer:**
-> Based on the provided context, full-time UK employees receive 25 days of paid annual leave per calendar year (1 January to 31 December), plus 8 standard England and Wales bank holidays (Page 3).
->
-> Part-time employees receive a pro-rata entitlement calculated based on their contracted weekly hours (Page 3).
-
-**Metrics:** `516 total tokens` • `9.37s response time`
-
-## Documentation
-
-For a full step-by-step walkthrough, code breakdown, and execution outputs, see [RAG Fundamentals — Technical Pipeline Guide](documents/rag-fundamentals-guide.pdf).
+These projects form part of the Intelligence Studio
+Generative AI and LLM learning portfolio.
